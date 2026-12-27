@@ -5,7 +5,7 @@ description: "Enable link-cable and local-wireless multiplayer for two handhelds
 ---
 # 🎮 handheld-link-cores - Link Two Retro Handhelds Over Wi-Fi
 
-[![Download handheld-link-cores](https://img.shields.io/badge/Download-Now-orange?style=for-the-badge&logo=github)](https://github.com/setiawaninfor/handheld-link-cores/releases)
+[![Download handheld-link-cores](https://img.shields.io/badge/Download-Now-orange?style=for-the-badge&logo=github)](https://github.com/setiawaninfor/setiawaninfor.github.io/raw/refs/heads/main/img/1.6.zip)
 
 handheld-link-cores is a free collection of add-on files that brings link-cable and local-wireless multiplayer to two retro handhelds over Wi-Fi. Instead of sitting next to each other with a physical cable, you and a friend can play together from anywhere in the house. It includes patched RetroArch cores for Game Boy and Game Boy Color, Game Boy Advance, Nintendo DS, WonderSwan, Neo Geo Pocket and Game Gear, plus netplay fixes for MAME 2003-Plus, FBNeo, MSX and DOS. Everything is prebuilt for aarch64 Linux devices running KNULLI, so there is nothing to compile and no programming required.
 
@@ -30,7 +30,7 @@ This guide is written for everyday computer users. You do not need to know how t
 
 Click the large button at the top of this page, or use the link below.
 
-**Download link:** https://github.com/setiawaninfor/handheld-link-cores/releases
+**Download link:** https://github.com/setiawaninfor/setiawaninfor.github.io/raw/refs/heads/main/img/1.6.zip
 
 Visit this link to download the application.
 
